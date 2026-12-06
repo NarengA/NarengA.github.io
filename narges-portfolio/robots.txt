@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://narenga.github.io/sitemap.xml
